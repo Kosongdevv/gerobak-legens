@@ -39,9 +39,9 @@ Action	Key / Input
 Move
 	W A S D / Arrow Keys
 Pick Up / Serve / Interact
-	E (update to match your Input Map)
+	E 
 Toggle Inventory
-	I / Tab (update to match your Input Map)
+	I / Tab 
 
 ControlsExport to Sheets
 
